@@ -154,7 +154,6 @@ The datasets were reviewed for their structure, data types, missing values, dupl
 | **Python** | Main programming language used for data preparation and analysis |
 | **Pandas** | Data loading, inspection, cleaning, transformation, manipulation, merging and analysis |
 | **NumPy** | Numerical operations and supporting data calculations |
-| **Matplotlib** | Imported in the Python notebook environment; Power BI was used for the final dashboard visualizations |
 | **Jupyter Notebook** | Interactive environment used to develop and document the Python workflow |
 | **Anaconda** | Python environment and Jupyter Notebook setup |
 | **Microsoft Power BI** | Interactive dashboard, KPI cards, charts and filters |
@@ -556,13 +555,12 @@ Install or have access to:
 - **Jupyter Notebook or Anaconda**
 - **Pandas**
 - **NumPy**
-- **Matplotlib**
 - **Microsoft Power BI Desktop** to open and explore the Power BI report
 
 If the required Python libraries are not installed, they can be installed using:
 
 ```bash
-python -m pip install "pandas>=2.0" numpy matplotlib jupyter
+python -m pip install "pandas>=2.0" numpy jupyter
 ```
 
 ### Step 1 — Download the Repository
