@@ -11,6 +11,19 @@
 
 > **Primary objective:** Transform seven selected raw CSV datasets into cleaned daily and hourly datasets, explore activity and sleep patterns using Python, create an enriched daily dataset, and present the findings through an interactive Power BI dashboard and supporting visualizations.
 
+
+---
+
+<a name="project-work-completion"></a>
+## 📅 Project Work & Completion Timeline
+
+- **Project Execution & Completion:** February – March 2026
+- **Work Completed:** Worked with 7 selected Fitbit CSV datasets using Python, Pandas and NumPy. Developed Python scripts and Jupyter Notebook workflows for data inspection, missing-value and duplicate checks, date-time standardization, dataset merging, feature engineering, descriptive statistics and exploratory data analysis. Created analytical visualizations and developed fitness and wellness insights.
+- **GitHub Publication:** September – October 2026. Organized and uploaded completed Python scripts, Jupyter Notebooks, supporting datasets, analytical outputs and project documentation to this repository.
+
+> **Data Period:** April 12, 2016 – May 12, 2016. This represents the original Fitbit data coverage, not the project execution period.
+
+
 ---
 
 ## 🧭 Quick Navigation
