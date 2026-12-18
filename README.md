@@ -756,14 +756,14 @@ It demonstrates practical skills in:
 ---
 
 <a name="author"></a>
-## 👤 Author
+## 👤 Author & Contact
 
 **Abhijeet Singh**
 
 Data Analytics | Python | Pandas | NumPy | Power BI | DAX
 
-- **GitHub Profile:** https://github.com/abhijit-singh-95628
-- **Bellabeat Project Repository:** https://github.com/abhijit-singh-95628/google-data-analytics-bellabeat-fitbit-capstone-python-power-bi
+- **Professional Portfolio:** [View Portfolio](https://overjoyed-rifle-e18.notion.site/Professional-PORTFOLIO-98290254d3fb83668b1f0131ebc430a1?pvs=74)
+- **Email:** [abhijeetsingh7564256@gmail.com](mailto:abhijeetsingh7564256@gmail.com)
 
 ---
 
